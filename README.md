@@ -1,5 +1,5 @@
 # EX No.6.2.DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
-## DATE:
+## DATE:04/12/2026
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -28,10 +28,18 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
  Identifying the given model.
 
 ### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+1.draw a rectangle.
+
+2.After drawing extrude it.
+<img width="1920" height="1080" alt="Screenshot (85)" src="https://github.com/user-attachments/assets/4b855461-a78b-47b8-9475-bf68d16b9dbf" />
 
 ### STEP 3: 
-We place the base model onto the X-Y plane.
+1.draw a side view of chair.
+
+2. width is 64mm and height is 96mm. 
+
+<img width="1920" height="1080" alt="Screenshot (87)" src="https://github.com/user-attachments/assets/7f7180a1-d2ae-444a-9231-952eaa205c1f" />
+
 
 ### STEP 4: Aligning the components
 Then we align the imported, Gear linkage model, in its respective slot of the base.
@@ -39,15 +47,19 @@ For aligning the component onto the base, we use the align option, available in 
 For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
 
 ### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+1.draw front view of chair.
+
+
+2.width is 35mm and height is 52mm.
+<img width="1920" height="1080" alt="Screenshot (88)" src="https://github.com/user-attachments/assets/fd5f78f0-c9cd-4ec0-b9ab-375153464be4" />
 
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
 
-## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
-
 ## OUTPUT:
+
+<img width="1920" height="1080" alt="Screenshot (89)" src="https://github.com/user-attachments/assets/7bb9f08c-b160-491a-91c7-c8b94ad30302" />
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
