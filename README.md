@@ -31,15 +31,15 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 1.draw a rectangle.
 
 2.After drawing extrude it.
-<img width="1920" height="1080" alt="Screenshot (85)" src="https://github.com/user-attachments/assets/4b855461-a78b-47b8-9475-bf68d16b9dbf" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b8bf334b-cbd4-44ef-a574-7347ba4219e3" />
+
 
 ### STEP 3: 
 1.draw a side view of chair.
 
 2. width is 64mm and height is 96mm. 
 
-<img width="1920" height="1080" alt="Screenshot (87)" src="https://github.com/user-attachments/assets/7f7180a1-d2ae-444a-9231-952eaa205c1f" />
-
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ead4cb57-3f52-468a-840d-aab4183ce41f" />
 
 ### STEP 4: Aligning the components
 Then we align the imported, Gear linkage model, in its respective slot of the base.
@@ -51,14 +51,16 @@ For aligning the component onto the base, we first select the “from” coordin
 
 
 2.width is 35mm and height is 52mm.
-<img width="1920" height="1080" alt="Screenshot (88)" src="https://github.com/user-attachments/assets/fd5f78f0-c9cd-4ec0-b9ab-375153464be4" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/98cb4164-f502-497d-960a-fdd384f5c1af" />
+
 
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
 
 ## OUTPUT:
 
-<img width="1920" height="1080" alt="Screenshot (89)" src="https://github.com/user-attachments/assets/7bb9f08c-b160-491a-91c7-c8b94ad30302" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8d4b050c-c0a6-4d64-89c7-f7bdf9992e2b" />
+
 
 
 ## RESULT:
